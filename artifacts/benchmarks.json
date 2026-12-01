@@ -1,0 +1,1368 @@
+{
+  "dataset_source": "Curated IMDb-Style Movie Review Benchmark (6000 reviews)",
+  "splits": {
+    "train": 4200,
+    "val": 900,
+    "test": 900
+  },
+  "vocab_size": 483,
+  "max_len": 128,
+  "models": [
+    {
+      "id": "multinomial_nb",
+      "display_name": "Multinomial Naive Bayes",
+      "family": "Classical ML",
+      "metrics": {
+        "accuracy": 0.9533,
+        "precision": 0.9474,
+        "recall": 0.96,
+        "f1": 0.9536,
+        "roc_auc": 0.9563,
+        "pr_auc": 0.9516,
+        "confusion_matrix": [
+          [
+            426,
+            24
+          ],
+          [
+            18,
+            432
+          ]
+        ],
+        "roc_curve": {
+          "fpr": [
+            0.0,
+            0.0,
+            0.0044,
+            0.0067,
+            0.0111,
+            0.0156,
+            0.02,
+            0.0244,
+            0.0289,
+            0.0311,
+            0.0356,
+            0.0378,
+            0.0422,
+            0.0444,
+            0.0489,
+            0.0511,
+            0.0533,
+            0.0822,
+            0.2022,
+            0.2667,
+            0.3089,
+            0.3311,
+            0.3467,
+            0.4467,
+            0.6178,
+            0.6778,
+            0.7111,
+            0.8311,
+            0.9533,
+            1.0
+          ],
+          "tpr": [
+            0.0,
+            0.2022,
+            0.2333,
+            0.3244,
+            0.3378,
+            0.3489,
+            0.3533,
+            0.4022,
+            0.4778,
+            0.5644,
+            0.5844,
+            0.6222,
+            0.6911,
+            0.8422,
+            0.8533,
+            0.8911,
+            0.96,
+            0.96,
+            0.9644,
+            0.9667,
+            0.9711,
+            0.9733,
+            0.9778,
+            0.98,
+            0.9844,
+            0.9867,
+            0.9911,
+            0.9933,
+            0.9978,
+            1.0
+          ]
+        },
+        "latency_ms": 0.003,
+        "parameters": 11688
+      }
+    },
+    {
+      "id": "logistic_regression",
+      "display_name": "Logistic Regression",
+      "family": "Classical ML",
+      "metrics": {
+        "accuracy": 0.9533,
+        "precision": 0.9474,
+        "recall": 0.96,
+        "f1": 0.9536,
+        "roc_auc": 0.9496,
+        "pr_auc": 0.9372,
+        "confusion_matrix": [
+          [
+            426,
+            24
+          ],
+          [
+            18,
+            432
+          ]
+        ],
+        "roc_curve": {
+          "fpr": [
+            0.0,
+            0.0,
+            0.0044,
+            0.0067,
+            0.0111,
+            0.0133,
+            0.0178,
+            0.02,
+            0.0244,
+            0.0267,
+            0.0311,
+            0.0356,
+            0.04,
+            0.0422,
+            0.0467,
+            0.0489,
+            0.0511,
+            0.1178,
+            0.2133,
+            0.3311,
+            0.3556,
+            0.6244,
+            0.6333,
+            0.6978,
+            0.7244,
+            0.8133,
+            0.8733,
+            0.9467,
+            0.9622,
+            1.0
+          ],
+          "tpr": [
+            0.0,
+            0.0578,
+            0.06,
+            0.1267,
+            0.1311,
+            0.28,
+            0.3111,
+            0.3622,
+            0.4133,
+            0.4733,
+            0.5422,
+            0.7644,
+            0.7822,
+            0.8,
+            0.8022,
+            0.94,
+            0.96,
+            0.96,
+            0.9644,
+            0.9667,
+            0.9711,
+            0.9733,
+            0.9778,
+            0.98,
+            0.9844,
+            0.9867,
+            0.9911,
+            0.9933,
+            0.9978,
+            1.0
+          ]
+        },
+        "latency_ms": 0.002,
+        "parameters": 5844
+      }
+    },
+    {
+      "id": "linear_svm",
+      "display_name": "Linear SVM (TF-IDF)",
+      "family": "Classical ML",
+      "metrics": {
+        "accuracy": 0.9522,
+        "precision": 0.9473,
+        "recall": 0.9578,
+        "f1": 0.9525,
+        "roc_auc": 0.951,
+        "pr_auc": 0.9373,
+        "confusion_matrix": [
+          [
+            426,
+            24
+          ],
+          [
+            19,
+            431
+          ]
+        ],
+        "roc_curve": {
+          "fpr": [
+            0.0,
+            0.0,
+            0.0044,
+            0.0067,
+            0.0111,
+            0.0133,
+            0.0156,
+            0.0222,
+            0.0244,
+            0.0289,
+            0.0311,
+            0.0333,
+            0.0378,
+            0.04,
+            0.0444,
+            0.0467,
+            0.0489,
+            0.0578,
+            0.1467,
+            0.3356,
+            0.3378,
+            0.4067,
+            0.5333,
+            0.6267,
+            0.7333,
+            0.7356,
+            0.7844,
+            0.9,
+            0.9067,
+            1.0
+          ],
+          "tpr": [
+            0.0,
+            0.0178,
+            0.08,
+            0.1333,
+            0.2356,
+            0.2667,
+            0.3156,
+            0.3378,
+            0.4311,
+            0.4644,
+            0.48,
+            0.6689,
+            0.7022,
+            0.7844,
+            0.9022,
+            0.9156,
+            0.9533,
+            0.96,
+            0.9622,
+            0.9644,
+            0.9667,
+            0.9733,
+            0.9756,
+            0.98,
+            0.9822,
+            0.9844,
+            0.9889,
+            0.9933,
+            0.9978,
+            1.0
+          ]
+        },
+        "latency_ms": 0.011,
+        "parameters": 5844
+      }
+    },
+    {
+      "id": "hist_gbt",
+      "display_name": "Gradient Boosted Trees (SVD)",
+      "family": "Classical ML",
+      "metrics": {
+        "accuracy": 0.9478,
+        "precision": 0.939,
+        "recall": 0.9578,
+        "f1": 0.9483,
+        "roc_auc": 0.9521,
+        "pr_auc": 0.9374,
+        "confusion_matrix": [
+          [
+            422,
+            28
+          ],
+          [
+            19,
+            431
+          ]
+        ],
+        "roc_curve": {
+          "fpr": [
+            0.0,
+            0.0022,
+            0.0044,
+            0.0089,
+            0.0111,
+            0.0156,
+            0.0178,
+            0.0222,
+            0.0267,
+            0.0289,
+            0.0333,
+            0.0356,
+            0.04,
+            0.0422,
+            0.0489,
+            0.0578,
+            0.06,
+            0.0711,
+            0.2511,
+            0.2911,
+            0.3,
+            0.4467,
+            0.4622,
+            0.4733,
+            0.5244,
+            0.6133,
+            0.8156,
+            0.9156,
+            0.9733,
+            1.0
+          ],
+          "tpr": [
+            0.0,
+            0.0156,
+            0.1244,
+            0.1578,
+            0.2133,
+            0.34,
+            0.4022,
+            0.44,
+            0.5244,
+            0.5578,
+            0.5933,
+            0.6289,
+            0.7133,
+            0.7933,
+            0.8244,
+            0.8978,
+            0.9533,
+            0.9578,
+            0.9622,
+            0.9644,
+            0.9689,
+            0.9711,
+            0.9756,
+            0.98,
+            0.9822,
+            0.9867,
+            0.9889,
+            0.9933,
+            0.9956,
+            1.0
+          ]
+        },
+        "latency_ms": 0.028,
+        "parameters": 3840
+      }
+    },
+    {
+      "id": "ann_mlp",
+      "display_name": "Deep ANN (MLP)",
+      "family": "Artificial Neural Network",
+      "metrics": {
+        "accuracy": 0.95,
+        "precision": 0.9412,
+        "recall": 0.96,
+        "f1": 0.9505,
+        "roc_auc": 0.9534,
+        "pr_auc": 0.9319,
+        "confusion_matrix": [
+          [
+            423,
+            27
+          ],
+          [
+            18,
+            432
+          ]
+        ],
+        "roc_curve": {
+          "fpr": [
+            0.0,
+            0.0044,
+            0.0067,
+            0.0089,
+            0.0133,
+            0.0133,
+            0.0178,
+            0.0222,
+            0.0244,
+            0.0289,
+            0.0311,
+            0.0356,
+            0.0356,
+            0.04,
+            0.0444,
+            0.0467,
+            0.0511,
+            0.06,
+            0.0867,
+            0.1533,
+            0.2,
+            0.2289,
+            0.4133,
+            0.6467,
+            0.7156,
+            0.74,
+            0.8933,
+            0.9,
+            0.9333,
+            1.0
+          ],
+          "tpr": [
+            0.0,
+            0.0089,
+            0.1533,
+            0.1844,
+            0.2022,
+            0.3022,
+            0.3467,
+            0.3689,
+            0.4733,
+            0.5044,
+            0.5422,
+            0.6378,
+            0.7089,
+            0.7289,
+            0.76,
+            0.8711,
+            0.9333,
+            0.9533,
+            0.9622,
+            0.9644,
+            0.9689,
+            0.9733,
+            0.9756,
+            0.98,
+            0.9844,
+            0.9844,
+            0.9889,
+            0.9933,
+            0.9956,
+            1.0
+          ]
+        },
+        "latency_ms": 0.051,
+        "parameters": 79777
+      }
+    },
+    {
+      "id": "std_lstm_overfit",
+      "display_name": "Unregularized LSTM (Baseline)",
+      "family": "Recurrent Neural Network",
+      "metrics": {
+        "accuracy": 0.9356,
+        "precision": 0.9298,
+        "recall": 0.9422,
+        "f1": 0.936,
+        "roc_auc": 0.9478,
+        "pr_auc": 0.9316,
+        "confusion_matrix": [
+          [
+            418,
+            32
+          ],
+          [
+            26,
+            424
+          ]
+        ],
+        "roc_curve": {
+          "fpr": [
+            0.0,
+            0.0022,
+            0.0067,
+            0.0089,
+            0.0133,
+            0.0178,
+            0.0222,
+            0.0267,
+            0.0311,
+            0.0333,
+            0.0378,
+            0.0422,
+            0.0467,
+            0.0511,
+            0.0556,
+            0.0578,
+            0.0711,
+            0.0933,
+            0.1156,
+            0.1644,
+            0.3244,
+            0.3511,
+            0.4,
+            0.5356,
+            0.54,
+            0.6156,
+            0.6556,
+            0.7267,
+            0.8333,
+            1.0
+          ],
+          "tpr": [
+            0.0,
+            0.0378,
+            0.0578,
+            0.1889,
+            0.2578,
+            0.3111,
+            0.3222,
+            0.4356,
+            0.5,
+            0.5489,
+            0.6422,
+            0.6867,
+            0.7089,
+            0.8156,
+            0.8889,
+            0.9333,
+            0.9356,
+            0.9467,
+            0.9533,
+            0.9578,
+            0.9622,
+            0.9644,
+            0.9689,
+            0.9756,
+            0.98,
+            0.9844,
+            0.9889,
+            0.9911,
+            0.9956,
+            1.0
+          ]
+        },
+        "latency_ms": 0.377,
+        "parameters": 120961
+      }
+    },
+    {
+      "id": "bilstm_attention",
+      "display_name": "BiLSTM + Self-Attention",
+      "family": "Recurrent Neural Network",
+      "metrics": {
+        "accuracy": 0.9489,
+        "precision": 0.941,
+        "recall": 0.9578,
+        "f1": 0.9493,
+        "roc_auc": 0.9499,
+        "pr_auc": 0.944,
+        "confusion_matrix": [
+          [
+            423,
+            27
+          ],
+          [
+            19,
+            431
+          ]
+        ],
+        "roc_curve": {
+          "fpr": [
+            0.0,
+            0.0022,
+            0.0044,
+            0.0089,
+            0.0133,
+            0.0178,
+            0.02,
+            0.0244,
+            0.0267,
+            0.0311,
+            0.0333,
+            0.0378,
+            0.04,
+            0.0444,
+            0.0467,
+            0.0511,
+            0.0533,
+            0.0622,
+            0.1467,
+            0.3444,
+            0.3533,
+            0.6378,
+            0.6533,
+            0.8044,
+            0.8311,
+            0.86,
+            0.8822,
+            0.9244,
+            0.98,
+            1.0
+          ],
+          "tpr": [
+            0.0,
+            0.06,
+            0.0778,
+            0.1867,
+            0.4067,
+            0.4422,
+            0.4711,
+            0.5022,
+            0.6222,
+            0.6267,
+            0.7111,
+            0.7422,
+            0.7711,
+            0.7933,
+            0.9044,
+            0.9178,
+            0.9556,
+            0.9578,
+            0.9622,
+            0.9644,
+            0.9689,
+            0.9711,
+            0.9756,
+            0.9778,
+            0.9822,
+            0.9844,
+            0.9889,
+            0.9911,
+            0.9978,
+            1.0
+          ]
+        },
+        "latency_ms": 0.548,
+        "parameters": 220577
+      }
+    },
+    {
+      "id": "cnn_bilstm_hybrid",
+      "display_name": "1D-CNN + BiLSTM Hybrid",
+      "family": "Hybrid Deep Network",
+      "metrics": {
+        "accuracy": 0.95,
+        "precision": 0.9412,
+        "recall": 0.96,
+        "f1": 0.9505,
+        "roc_auc": 0.9493,
+        "pr_auc": 0.9357,
+        "confusion_matrix": [
+          [
+            423,
+            27
+          ],
+          [
+            18,
+            432
+          ]
+        ],
+        "roc_curve": {
+          "fpr": [
+            0.0,
+            0.0022,
+            0.0067,
+            0.0089,
+            0.0133,
+            0.0156,
+            0.0178,
+            0.0222,
+            0.0244,
+            0.0289,
+            0.0311,
+            0.0333,
+            0.0378,
+            0.04,
+            0.0444,
+            0.0511,
+            0.0533,
+            0.0578,
+            0.06,
+            0.0844,
+            0.3089,
+            0.4467,
+            0.6978,
+            0.7556,
+            0.8022,
+            0.8356,
+            0.8467,
+            0.9467,
+            0.9578,
+            1.0
+          ],
+          "tpr": [
+            0.0,
+            0.1444,
+            0.16,
+            0.2178,
+            0.2667,
+            0.2778,
+            0.3333,
+            0.3644,
+            0.4489,
+            0.5289,
+            0.6289,
+            0.6911,
+            0.72,
+            0.7911,
+            0.8422,
+            0.8467,
+            0.8933,
+            0.8956,
+            0.96,
+            0.9622,
+            0.9644,
+            0.9733,
+            0.9756,
+            0.98,
+            0.9822,
+            0.9867,
+            0.9911,
+            0.9933,
+            0.9978,
+            1.0
+          ]
+        },
+        "latency_ms": 0.808,
+        "parameters": 185313
+      }
+    }
+  ],
+  "learning_curves": {
+    "ann_mlp": {
+      "train_loss": [
+        0.5168,
+        0.2781,
+        0.2294,
+        0.2185,
+        0.2141,
+        0.2115,
+        0.213,
+        0.2075
+      ],
+      "val_loss": [
+        0.2173,
+        0.1782,
+        0.1753,
+        0.175,
+        0.1758,
+        0.1754,
+        0.1761,
+        0.1751
+      ],
+      "train_acc": [
+        0.7405,
+        0.9143,
+        0.9388,
+        0.9431,
+        0.9474,
+        0.9462,
+        0.9436,
+        0.9471
+      ],
+      "val_acc": [
+        0.93,
+        0.9567,
+        0.9578,
+        0.9578,
+        0.9578,
+        0.9578,
+        0.9578,
+        0.9578
+      ]
+    },
+    "std_lstm_overfit": {
+      "train_loss": [
+        0.3402,
+        0.2064,
+        0.2006,
+        0.1947,
+        0.1891,
+        0.1851,
+        0.1779,
+        0.174,
+        0.1656,
+        0.1628,
+        0.1553,
+        0.1454,
+        0.1338,
+        0.1344,
+        0.1201,
+        0.1094
+      ],
+      "val_loss": [
+        0.2017,
+        0.1884,
+        0.1857,
+        0.1906,
+        0.1911,
+        0.1923,
+        0.2012,
+        0.2006,
+        0.2028,
+        0.2098,
+        0.2145,
+        0.2347,
+        0.2266,
+        0.2329,
+        0.2525,
+        0.2728
+      ],
+      "train_acc": [
+        0.8748,
+        0.9467,
+        0.9486,
+        0.9483,
+        0.95,
+        0.9493,
+        0.9502,
+        0.9502,
+        0.9529,
+        0.9531,
+        0.9543,
+        0.9576,
+        0.961,
+        0.9583,
+        0.9636,
+        0.9662
+      ],
+      "val_acc": [
+        0.9533,
+        0.9567,
+        0.9578,
+        0.9567,
+        0.9578,
+        0.9567,
+        0.9544,
+        0.9533,
+        0.9511,
+        0.9489,
+        0.9478,
+        0.9478,
+        0.9522,
+        0.9489,
+        0.9478,
+        0.9433
+      ]
+    },
+    "bilstm_attention": {
+      "train_loss": [
+        0.3378,
+        0.2239,
+        0.2159,
+        0.2069,
+        0.2017,
+        0.1939,
+        0.1792
+      ],
+      "val_loss": [
+        0.188,
+        0.1792,
+        0.1782,
+        0.1844,
+        0.1979,
+        0.1979,
+        0.1968
+      ],
+      "train_acc": [
+        0.8864,
+        0.9455,
+        0.9469,
+        0.946,
+        0.9476,
+        0.9471,
+        0.9488
+      ],
+      "val_acc": [
+        0.9567,
+        0.9589,
+        0.9578,
+        0.9578,
+        0.9556,
+        0.9578,
+        0.9567
+      ]
+    },
+    "cnn_bilstm_hybrid": {
+      "train_loss": [
+        0.3323,
+        0.2188,
+        0.2097,
+        0.207,
+        0.2045,
+        0.1923,
+        0.1805
+      ],
+      "val_loss": [
+        0.1896,
+        0.1864,
+        0.1814,
+        0.183,
+        0.1847,
+        0.1887,
+        0.1871
+      ],
+      "train_acc": [
+        0.8819,
+        0.9452,
+        0.9471,
+        0.9469,
+        0.945,
+        0.9479,
+        0.9476
+      ],
+      "val_acc": [
+        0.9567,
+        0.9567,
+        0.9578,
+        0.9567,
+        0.9567,
+        0.9578,
+        0.9567
+      ]
+    }
+  },
+  "stress_tests": [
+    {
+      "text": "Not bad at all; the performances are heartfelt and the score is wonderful.",
+      "category": "Negation reversal",
+      "expected": "Positive",
+      "linear_svm_prob": 0.9457,
+      "ann_mlp_prob": 0.9627,
+      "bilstm_attention_prob": 0.8699,
+      "cnn_bilstm_hybrid_prob": 0.9629
+    },
+    {
+      "text": "This movie is not good. Wooden acting and a completely incoherent plot.",
+      "category": "Direct negation",
+      "expected": "Negative",
+      "linear_svm_prob": 0.075,
+      "ann_mlp_prob": 0.042,
+      "bilstm_attention_prob": 0.0266,
+      "cnn_bilstm_hybrid_prob": 0.0362
+    },
+    {
+      "text": "Although the opening drags slightly, the third act is breathtaking and moving.",
+      "category": "Contrastive positive",
+      "expected": "Positive",
+      "linear_svm_prob": 0.9005,
+      "ann_mlp_prob": 0.9629,
+      "bilstm_attention_prob": 0.9619,
+      "cnn_bilstm_hybrid_prob": 0.9459
+    },
+    {
+      "text": "Visually stunning cinematography, yet the screenplay is hollow and dull.",
+      "category": "Contrastive negative",
+      "expected": "Negative",
+      "linear_svm_prob": 0.384,
+      "ann_mlp_prob": 0.0413,
+      "bilstm_attention_prob": 0.1229,
+      "cnn_bilstm_hybrid_prob": 0.4601
+    },
+    {
+      "text": "Never boring for a second; razor-sharp dialogue and phenomenal direction.",
+      "category": "Negative adverb + positive",
+      "expected": "Positive",
+      "linear_svm_prob": 0.9444,
+      "ann_mlp_prob": 0.9647,
+      "bilstm_attention_prob": 0.9173,
+      "cnn_bilstm_hybrid_prob": 0.9562
+    },
+    {
+      "text": "Hardly a masterpiece; honestly, it is a tedious cure for insomnia.",
+      "category": "Idiom / damp praise",
+      "expected": "Negative",
+      "linear_svm_prob": 0.1108,
+      "ann_mlp_prob": 0.044,
+      "bilstm_attention_prob": 0.1441,
+      "cnn_bilstm_hybrid_prob": 0.0362
+    },
+    {
+      "text": "Far from disappointing, it turns out to be a triumphant cinematic gem.",
+      "category": "Double-negative positive",
+      "expected": "Positive",
+      "linear_svm_prob": 0.6047,
+      "ann_mlp_prob": 0.8882,
+      "bilstm_attention_prob": 0.5847,
+      "cnn_bilstm_hybrid_prob": 0.9266
+    },
+    {
+      "text": "Two hours of my life I will never get back. Avoid at all costs.",
+      "category": "Strong negative idiom",
+      "expected": "Negative",
+      "linear_svm_prob": 0.1213,
+      "ann_mlp_prob": 0.9565,
+      "bilstm_attention_prob": 0.1279,
+      "cnn_bilstm_hybrid_prob": 0.4333
+    }
+  ],
+  "eda": {
+    "total_samples": 6000,
+    "positive_count": 3000,
+    "negative_count": 3000,
+    "avg_word_count": 28.4,
+    "p95_word_count": 47,
+    "word_length_hist": [
+      {
+        "range": "0-20",
+        "positive": 616,
+        "negative": 573
+      },
+      {
+        "range": "20-40",
+        "positive": 2008,
+        "negative": 1991
+      },
+      {
+        "range": "40-60",
+        "positive": 370,
+        "negative": 430
+      },
+      {
+        "range": "60-80",
+        "positive": 6,
+        "negative": 6
+      },
+      {
+        "range": "80-100",
+        "positive": 0,
+        "negative": 0
+      },
+      {
+        "range": "100-150",
+        "positive": 0,
+        "negative": 0
+      },
+      {
+        "range": "150-300",
+        "positive": 0,
+        "negative": 0
+      }
+    ],
+    "char_length_hist": [
+      {
+        "range": "0-150",
+        "positive": 739,
+        "negative": 785
+      },
+      {
+        "range": "150-300",
+        "positive": 2150,
+        "negative": 2126
+      },
+      {
+        "range": "300-450",
+        "positive": 111,
+        "negative": 89
+      },
+      {
+        "range": "450-600",
+        "positive": 0,
+        "negative": 0
+      },
+      {
+        "range": "600-900",
+        "positive": 0,
+        "negative": 0
+      },
+      {
+        "range": "900-1500",
+        "positive": 0,
+        "negative": 0
+      }
+    ],
+    "top_unigrams_pos": [
+      {
+        "term": "not",
+        "count": 1185
+      },
+      {
+        "term": "pacing",
+        "count": 722
+      },
+      {
+        "term": "story",
+        "count": 671
+      },
+      {
+        "term": "every",
+        "count": 665
+      },
+      {
+        "term": "feels",
+        "count": 533
+      },
+      {
+        "term": "far",
+        "count": 483
+      },
+      {
+        "term": "never",
+        "count": 460
+      },
+      {
+        "term": "masterpiece",
+        "count": 455
+      },
+      {
+        "term": "emotional",
+        "count": 451
+      },
+      {
+        "term": "even",
+        "count": 443
+      },
+      {
+        "term": "disappointing",
+        "count": 439
+      },
+      {
+        "term": "scene",
+        "count": 433
+      }
+    ],
+    "top_unigrams_neg": [
+      {
+        "term": "not",
+        "count": 1026
+      },
+      {
+        "term": "feels",
+        "count": 740
+      },
+      {
+        "term": "finish",
+        "count": 623
+      },
+      {
+        "term": "start",
+        "count": 623
+      },
+      {
+        "term": "completely",
+        "count": 582
+      },
+      {
+        "term": "pacing",
+        "count": 568
+      },
+      {
+        "term": "dialogue",
+        "count": 522
+      },
+      {
+        "term": "acting",
+        "count": 508
+      },
+      {
+        "term": "premise",
+        "count": 459
+      },
+      {
+        "term": "writing",
+        "count": 439
+      },
+      {
+        "term": "makes",
+        "count": 437
+      },
+      {
+        "term": "hard",
+        "count": 433
+      }
+    ],
+    "top_bigrams_pos": [
+      {
+        "term": "far disappointing",
+        "count": 439
+      },
+      {
+        "term": "start finish",
+        "count": 414
+      },
+      {
+        "term": "every scene",
+        "count": 408
+      },
+      {
+        "term": "two hours",
+        "count": 321
+      },
+      {
+        "term": "not bad",
+        "count": 301
+      },
+      {
+        "term": "fans genre",
+        "count": 260
+      },
+      {
+        "term": "disappointing proves",
+        "count": 233
+      },
+      {
+        "term": "scene feels",
+        "count": 231
+      },
+      {
+        "term": "emotional range",
+        "count": 228
+      },
+      {
+        "term": "protagonist shows",
+        "count": 228
+      },
+      {
+        "term": "range throughout",
+        "count": 228
+      },
+      {
+        "term": "every shot",
+        "count": 227
+      }
+    ],
+    "top_bigrams_neg": [
+      {
+        "term": "start finish",
+        "count": 623
+      },
+      {
+        "term": "not good",
+        "count": 401
+      },
+      {
+        "term": "near worth",
+        "count": 263
+      },
+      {
+        "term": "nowhere near",
+        "count": 263
+      },
+      {
+        "term": "not clever",
+        "count": 263
+      },
+      {
+        "term": "clever nowhere",
+        "count": 263
+      },
+      {
+        "term": "worth ticket",
+        "count": 263
+      },
+      {
+        "term": "good not",
+        "count": 263
+      },
+      {
+        "term": "middle act",
+        "count": 253
+      },
+      {
+        "term": "filler stretches",
+        "count": 253
+      },
+      {
+        "term": "act endlessly",
+        "count": 253
+      },
+      {
+        "term": "stretches middle",
+        "count": 253
+      }
+    ],
+    "top_trigrams_pos": [
+      {
+        "term": "far disappointing proves",
+        "count": 233
+      },
+      {
+        "term": "emotional range throughout",
+        "count": 228
+      },
+      {
+        "term": "framing every shot",
+        "count": 227
+      },
+      {
+        "term": "every shot care",
+        "count": 227
+      },
+      {
+        "term": "elevates even quiet",
+        "count": 226
+      },
+      {
+        "term": "even quiet moments",
+        "count": 226
+      },
+      {
+        "term": "not regret spending",
+        "count": 226
+      },
+      {
+        "term": "regret spending two",
+        "count": 226
+      },
+      {
+        "term": "will not regret",
+        "count": 226
+      },
+      {
+        "term": "ensemble elevates even",
+        "count": 226
+      }
+    ],
+    "top_trigrams_neg": [
+      {
+        "term": "not clever nowhere",
+        "count": 263
+      },
+      {
+        "term": "not good not",
+        "count": 263
+      },
+      {
+        "term": "near worth ticket",
+        "count": 263
+      },
+      {
+        "term": "nowhere near worth",
+        "count": 263
+      },
+      {
+        "term": "good not clever",
+        "count": 263
+      },
+      {
+        "term": "clever nowhere near",
+        "count": 263
+      },
+      {
+        "term": "middle act endlessly",
+        "count": 253
+      },
+      {
+        "term": "stretches middle act",
+        "count": 253
+      },
+      {
+        "term": "filler stretches middle",
+        "count": 253
+      },
+      {
+        "term": "manufacture emotion never",
+        "count": 247
+      }
+    ]
+  }
+}

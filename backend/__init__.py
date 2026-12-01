@@ -1,0 +1,1 @@
+"""CinePulse FastAPI backend package."""

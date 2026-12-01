@@ -1,0 +1,30 @@
+\documentclass[12pt,a4paper]{report}
+\usepackage{amsmath,amssymb,booktabs,graphicx,hyperref}
+\title{Sentiment Analysis for Movie Reviews Using Artificial Neural Networks and Recurrent Neural Networks}
+\author{Aqib Akhtar Zia (Roll No.: 2104790105001) \\ Supervisor: Mohd Arif (HOD, CSE) \\ Rajshree Institute of Management \& Technology, Bareilly (AKTU)}
+\date{Summer Internship Thesis \& Applied ML Report}
+\begin{document}
+\maketitle
+\begin{abstract}
+This thesis investigates classical ML baselines (Negation-Scoped TF-IDF + Multinomial NB, Logistic Regression, Calibrated Linear SVM, HistGBT) alongside Deep Learning architectures (Deep MLP-ANN, Unregularized LSTM, Regularized BiLSTM + Bahdanau Self-Attention, and 1D-CNN + BiLSTM Hybrid) for movie review sentiment classification, diagnosing overfitting and deploying the complete system via FastAPI, React, and Docker.
+\end{abstract}
+\chapter{Experimental Benchmark Summary}
+\begin{table}[h]
+\centering
+\begin{tabular}{llcccc}
+\toprule
+Model & Family & Acc (\%) & F1 (\%) & ROC-AUC & Latency (ms) \\
+\midrule
+Multinomial Naive Bayes & Classical ML & 95.33\% & 95.36\% & 0.9563 & 0.003 \\
+Logistic Regression & Classical ML & 95.33\% & 95.36\% & 0.9496 & 0.002 \\
+Linear SVM (TF-IDF) & Classical ML & 95.22\% & 95.25\% & 0.9510 & 0.011 \\
+Gradient Boosted Trees (SVD) & Classical ML & 94.78\% & 94.83\% & 0.9521 & 0.028 \\
+Deep ANN (MLP) & Artificial Neural Network & 95.00\% & 95.05\% & 0.9534 & 0.051 \\
+Unregularized LSTM (Baseline) & Recurrent Neural Network & 93.56\% & 93.60\% & 0.9478 & 0.377 \\
+BiLSTM + Self-Attention & Recurrent Neural Network & 94.89\% & 94.93\% & 0.9499 & 0.548 \\
+1D-CNN + BiLSTM Hybrid & Hybrid Deep Network & 95.00\% & 95.05\% & 0.9493 & 0.808 \\
+\bottomrule
+\end{tabular}
+\caption{Held-Out Test Evaluation ($N=900$).}
+\end{table}
+\end{document}
